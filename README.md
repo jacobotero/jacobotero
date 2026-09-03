@@ -1,7 +1,7 @@
 # 👋 Hey, I'm Jacob Otero  
 
 🎓 Computer Science Student @ The University of Alabama  
-💼 Co-Op Engineer @ Mercedes-Benz  
+💼 Prev. Co-Op Software Engineer @ Mercedes-Benz  
 📍 Based in DFW  
 
 ---
